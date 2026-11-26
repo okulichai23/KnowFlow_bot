@@ -38,8 +38,8 @@ KnowFlow — Telegram-бот, который помогает новому со�
 
 1. Клонируйте репозиторий:
    ```
-   git clone https://github.com/aaklch/ИМЯ_РЕПОЗИТОРИЯ.git
-   cd ИМЯ_РЕПОЗИТОРИЯ
+   git clone https://github.com/okulichai23/KnowFlow_bot.git
+   cd KnowFlow_bot
    ```
 2. Создайте виртуальное окружение и установите зависимости:
    ```
